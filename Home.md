@@ -3,11 +3,12 @@ Welcome to the **MathGl-based visualization module** wiki! Here you can find cod
 # Module structure
 ![UML Diagram](https://github.com/vanyason/MathGl-based-visualization-module/blob/master/Screenshots/UML_Class_diagram)
 
-## members of the hierarchy
+# Members of the hierarchy
 
 * [[MathGLGraphics class]]
 * [[MathGLGraphicsObjects class]]
 * [[FunctionArg struct]]
+* [[MathGLGraphicsFrameParametres]]
 
 # Usage examples
 
