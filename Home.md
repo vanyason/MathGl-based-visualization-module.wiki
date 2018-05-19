@@ -10,5 +10,5 @@ Welcome to the **MathGl-based visualization module** wiki! Here you can find cod
 * [[Function with two argument using syntax parser]]
 * [[Animation]]
 * [[Save to *.BMP image]]
-
-https://github.com/SFML/SFML.wiki.git
+# Known Issues 
+[Check here](https://github.com/vanyason/MathGl-based-visualization-module/issues)
