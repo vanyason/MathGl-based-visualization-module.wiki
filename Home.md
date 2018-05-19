@@ -1,7 +1,7 @@
 Welcome to the **MathGl-based visualization module** wiki! Here you can find code examples and information about module structure 
 
 # Module structure
-![UML Diagram](https://github.com/vanyason/MathGl-based-visualization-module/blob/master/Screenshots/UML_Class_diagram)
+* [[UML Diagram]]
 
 ***
 ## members of the hierarchy
