@@ -1,5 +1,7 @@
 Welcome to the **MathGl-based visualization module** wiki! Here you can find code examples and information about module structure 
 
+# Module structure
+
 # Usage examples
 
 * [[Function with one argument]]
