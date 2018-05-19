@@ -9,3 +9,5 @@ Welcome to the MathGl-based-visualisation-module wiki! Here you can find code ex
 * [[Animation]]
 * [[Save to *.BMP image]]
 
+https://github.com/SFML/SFML.wiki.git
+
