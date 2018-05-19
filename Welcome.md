@@ -4,8 +4,8 @@ Welcome to the MathGl-based-visualisation-module wiki! Here you can find code ex
 
 * [[Function with one argument]]
 * [[Function with one argument using syntax parser ]]
-* [[Function with one argument]]
-* [[Function with one argument using syntax parser]]
+* [[Function with two argument]]
+* [[Function with two argument using syntax parser]]
 * [[Animation]]
 * [[Save to *.BMP image]]
 
