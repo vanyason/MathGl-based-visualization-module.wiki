@@ -1,4 +1,4 @@
-`#include "../include/mathGL_graphics.h"
+```#include "../include/mathGL_graphics.h"
 #include <cmath>
 #include <list>
 #include <string>
@@ -26,6 +26,8 @@ int main()
     gr.plotQT("sin(x)");
 
     return 0;
-}`
+}
+```
+
 
 ![Result](https://github.com/vanyason/MathGl-based-visualization-module/blob/master/Screenshots/example1.png)
