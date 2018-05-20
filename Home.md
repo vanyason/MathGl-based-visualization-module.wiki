@@ -16,7 +16,7 @@ Welcome to the **MathGl-based visualization module** wiki! Here you can find cod
 * [[Function with one argument using syntax parser ]]
 * [[Function with two argument]]
 * [[Function with two argument using syntax parser]]
-* [[Animation]]
-* [[Save to *.BMP image]]
+* [[Animation and Saving to file]]
+* [[luminescence spectrum]]
 # Known Issues 
 [Check here](https://github.com/vanyason/MathGl-based-visualization-module/issues)
